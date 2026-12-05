@@ -81,10 +81,3 @@ AI 长篇小说创作一体化工作台，同时支持中文与英文小说写�
 
 ---
 
-## 来源
-
-整合自以下 6 个开源仓库，均为 MIT 许可，原 LICENSE 随各自资产保留：
-
-`Nanako0129/sepia` · `wgwtest/novel-writing` · `kshanxs/book-writer-skill` · `Calliope-Editor/writing-skills` · `waylean/plotrail` · `ZanePoe/awesome_novel_writing`
-
-冲突裁决、重复功能合并与逐仓库依赖清单见 `references/INTEGRATION.md`。
